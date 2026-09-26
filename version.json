@@ -1,15 +1,13 @@
 {
   "qb": {
     "dealership": {
-      "version": "1.0.1",
-      "releaseDate": "2026-09-01",
+      "version": "1.0.2",
+      "releaseDate": "2026-09-27",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Custom vehicle categories are now supported. Any category name in your vehicle list that isn't a built-in GTA class becomes its own category." },
-        { "text": "Custom categories can be assigned when creating or editing a dealership." },
-        { "text": "The showroom catalog now groups vehicles by your own category names instead of GTA class names." },
-        { "text": "You can type a category when adding or editing a vehicle instead of only picking from the built-in list." },
+        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
+        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -17,15 +15,13 @@
   },
   "qbox": {
     "dealership": {
-      "version": "1.0.1",
-      "releaseDate": "2026-09-01",
+      "version": "1.0.2",
+      "releaseDate": "2026-09-27",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Custom vehicle categories are now supported. Any category name in your vehicle list that isn't a built-in GTA class becomes its own category." },
-        { "text": "Custom categories can be assigned when creating or editing a dealership." },
-        { "text": "The showroom catalog now groups vehicles by your own category names instead of GTA class names." },
-        { "text": "You can type a category when adding or editing a vehicle instead of only picking from the built-in list." },
+        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
+        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -33,15 +29,13 @@
   },
   "esx": {
     "dealership": {
-      "version": "1.0.1",
-      "releaseDate": "2026-09-01",
+      "version": "1.0.2",
+      "releaseDate": "2026-09-27",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Custom vehicle categories are now supported. Any category name in your vehicle list that isn't a built-in GTA class becomes its own category." },
-        { "text": "Custom categories can be assigned when creating or editing a dealership." },
-        { "text": "The showroom catalog now groups vehicles by your own category names instead of GTA class names." },
-        { "text": "You can type a category when adding or editing a vehicle instead of only picking from the built-in list." },
+        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
+        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
       ],
       "missingFeatures": [],
       "removed": []
