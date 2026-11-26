@@ -1,13 +1,12 @@
 {
   "qb": {
     "dealership": {
-      "version": "1.0.2",
-      "releaseDate": "2026-09-27",
+      "version": "1.0.3",
+      "releaseDate": "2026-11-14",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
-        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
+        { "text": "Added Finance Rules: you can now enable instalment plans for the whole dealership or per category instead of vehicle by vehicle, and newly delivered vehicles pick them up automatically. Individual vehicles can still have their own plans or be set to cash only. Found under Management → Vehicles → Finance Rules." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -15,13 +14,12 @@
   },
   "qbox": {
     "dealership": {
-      "version": "1.0.2",
-      "releaseDate": "2026-09-27",
+      "version": "1.0.3",
+      "releaseDate": "2026-11-14",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
-        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
+        { "text": "Added Finance Rules: you can now enable instalment plans for the whole dealership or per category instead of vehicle by vehicle, and newly delivered vehicles pick them up automatically. Individual vehicles can still have their own plans or be set to cash only. Found under Management → Vehicles → Finance Rules." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -29,13 +27,12 @@
   },
   "esx": {
     "dealership": {
-      "version": "1.0.2",
-      "releaseDate": "2026-09-27",
+      "version": "1.0.3",
+      "releaseDate": "2026-11-14",
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Fixed multiple preview vehicles spawning on top of each other in the catalog when clicking a vehicle more than once or scrolling through vehicles too quickly (mainly affected addon/modded vehicles)." },
-        { "text": "Fixed test drive ending earlier than the configured duration, it now lasts exactly as long as set." }
+        { "text": "Added Finance Rules: you can now enable instalment plans for the whole dealership or per category instead of vehicle by vehicle, and newly delivered vehicles pick them up automatically. Individual vehicles can still have their own plans or be set to cash only. Found under Management → Vehicles → Finance Rules." }
       ],
       "missingFeatures": [],
       "removed": []
